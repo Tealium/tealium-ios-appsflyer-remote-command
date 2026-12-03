@@ -9,11 +9,7 @@
 import XCTest
 @testable import TealiumAppsFlyer
 import AppsFlyerLib
-#if COCOAPODS
-import TealiumSwift
-#else
 import TealiumCore
-#endif
 
 /// Exercises the real `AppsFlyerInstance` body against the
 /// `AppsFlyerLib.shared()` singleton. Mock-based coverage in

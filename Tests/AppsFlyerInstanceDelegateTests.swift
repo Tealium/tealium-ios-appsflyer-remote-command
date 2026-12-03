@@ -9,11 +9,7 @@
 import XCTest
 @testable import TealiumAppsFlyer
 import AppsFlyerLib
-#if COCOAPODS
-import TealiumSwift
-#else
 import TealiumCore
-#endif
 
 /// Tests for AppsFlyerInstance delegate methods that relay attribution events
 /// to Tealium. Uses a spy subclass to intercept tealiumTrack calls without

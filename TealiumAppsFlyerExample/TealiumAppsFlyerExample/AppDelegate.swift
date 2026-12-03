@@ -8,7 +8,6 @@
 
 import UIKit
 import UserNotifications
-import TealiumSwift
 import AppsFlyerLib
 
 @UIApplicationMain
