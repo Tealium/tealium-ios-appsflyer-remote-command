@@ -15,6 +15,7 @@
 		9C0B864E3043A26C67DF08B2 /* AppsFlyerLib in Frameworks */ = {isa = PBXBuildFile; productRef = F9E5EFF1117029308F438038 /* AppsFlyerLib */; };
 		CF030DAA251E853F002999B0 /* appsflyer.json in Resources */ = {isa = PBXBuildFile; fileRef = CF030DA9251E853F002999B0 /* appsflyer.json */; };
 		CF1400C323036575002AC330 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1400C223036575002AC330 /* AppDelegate.swift */; };
+		248AC1D8735AAE1FC2B9E1CF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5840DBF8D133D86F9B16CB4 /* SceneDelegate.swift */; };
 		CF1400CA23036576002AC330 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CF1400C923036576002AC330 /* Assets.xcassets */; };
 		CF1400D5230365B9002AC330 /* TealiumHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1400D4230365B9002AC330 /* TealiumHelper.swift */; };
 		CF1400D8230365C3002AC330 /* DateExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1400D6230365C2002AC330 /* DateExtensions.swift */; };
@@ -39,6 +40,7 @@
 		CF030DA9251E853F002999B0 /* appsflyer.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = appsflyer.json; sourceTree = "<group>"; };
 		CF1400BF23036575002AC330 /* TealiumAppsFlyerExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TealiumAppsFlyerExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CF1400C223036575002AC330 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E5840DBF8D133D86F9B16CB4 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		CF1400C923036576002AC330 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		CF1400CE23036576002AC330 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		CF1400D4230365B9002AC330 /* TealiumHelper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TealiumHelper.swift; sourceTree = "<group>"; };
@@ -113,6 +115,7 @@
 				CF1400D6230365C2002AC330 /* DateExtensions.swift */,
 				CF1400D7230365C3002AC330 /* ProductCell.swift */,
 				CF1400C223036575002AC330 /* AppDelegate.swift */,
+				E5840DBF8D133D86F9B16CB4 /* SceneDelegate.swift */,
 				CF030DA9251E853F002999B0 /* appsflyer.json */,
 				CF140183230366C0002AC330 /* Storyboard */,
 				CF1400DA230365E4002AC330 /* View Controllers */,
@@ -268,6 +271,7 @@
 				CF1400F2230365E4002AC330 /* LoginViewController.swift in Sources */,
 				CF1400F3230365E4002AC330 /* CategoryViewController.swift in Sources */,
 				CF1400C323036575002AC330 /* AppDelegate.swift in Sources */,
+				248AC1D8735AAE1FC2B9E1CF /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
