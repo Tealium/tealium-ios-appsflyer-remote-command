@@ -26,7 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - AppsFlyer iOS SDK `>= 7.0.3, < 8.0` (SPM), `>= 7.0.3` (Carthage); TealiumSwift `~> 2.19`
-- **Breaking:** `TealiumAppsFlyer.xcframework` (Carthage, release zip) is static and no longer bundles AppsFlyerLib. Link AppsFlyerLib in the app and set `TealiumAppsFlyer` to **Do Not Embed**. See [Installation](README.md#installation)
+- **Breaking:** `TealiumAppsFlyer.xcframework` (Carthage, release zip) no longer bundles AppsFlyerLib and links AppsFlyer's dynamic `AppsFlyerLib.xcframework` instead. Carthage downloads it automatically through this repository's Cartfile; add it to the app next to `TealiumAppsFlyer` and set both to **Embed & Sign**. Remove any AppsFlyer `binary` line of your own so the static AppsFlyerLib isn't linked as well. See [Installation](README.md#installation)
 - **Breaking:** remove your `AppsFlyerLib.shared().start()` call from `applicationDidBecomeActive`. SDK 7 starts inside the session-ready listener; `AppsFlyerSessionMode` decides who owns it
 - **Breaking:** `onReady` means "AppsFlyer has credentials" and runs on the main thread. Every command's SDK call queues until then and runs in command order
 - **Breaking:** `disabletracking` requires `stop_tracking` (no longer defaults to `false`)
