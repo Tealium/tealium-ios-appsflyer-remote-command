@@ -5,26 +5,27 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [4.0.0] - 2026-10-22
+## [4.0.0] - 2026-12-03
 
 ### Added
 - `AppsFlyerSessionMode` (required): `.automatic` lets the RemoteCommand register the session-ready listener and call `start`; `.appManaged` leaves both to the app, e.g. to wait for ATT consent. See README
 - Hashed-PII commands: `setuseremail`, `setuserfirstname`, `setuserlastname`, `setuserfbloginid`, `clearuserpii`. The SDK hashes values on-device, except `fb_login_id`
 - `handleopen` command for deep links. Requires `config.sendDeepLinkEvent = true`; for Universal Links the app also calls `AppsFlyerLib.shared().handleLaunchOptions(_:)`
-- `setconsentdata` command (GDPR/DMA). Map it before `initialize` to include consent in the first session: `"launch": "setconsentdata,initialize"`
-- Commands: `setappinviteonelink`, `anonymizeuser`, `logadrevenue`, `setpartnerdata`, `setsharingfilterforpartners`, `setuserphone`, `setcurrentdevicelanguage`, `sethost`
-- Currency setting, deep link URL resolution and parameters, `locationcoordinates` event
-- Aliases: `stoptracking` (Android name for `disabletracking`) and `disabledevicetracking` (for `anonymizeuser`)
+- `setconsentdata` command (GDPR/DMA). In `.automatic` mode, map it before `initialize` to include consent in the first session: `"launch": "setconsentdata,initialize"`
+- Commands: `setappinviteonelink`, `anonymizeuser`, `logadrevenue`, `setpartnerdata`, `setsharingfilterforpartners`, `setuserphone`, `setcurrentdevicelanguage`
+- Initialize settings: `enable_tcf_data_collection`, `deep_link_timeout`, `deep_link_parameters`, `one_link_custom_domains`, `push_notification_deep_link_path`, `enable_facebook_deferred_applinks`, `facebook_deferred_app_link`, `disable_apple_ads_attribution`, `disable_idfv_collection`
+- `locationcoordinates` event
+- Aliases: `stoptracking` (for `disabletracking`), `disabledevicetracking` (for `anonymizeuser`), `disable_advertising_identifiers` (for `disable_ad_tracking`), `resolve_deep_links` (for `af_deep_link`), and the event names `levelachieved` (for `achievelevel`), `contentview` (for `viewedcontent`), `tutorialcompletion` (for `completetutorial`), `achievementunlocked` (for `unlockachievement`) and `openfrompushnotification` (for `pushnotificationopened`)
 - `fb_login_id`, `af_lat`, `af_long`, `ad_revenue_amount` and the settings `deep_link_timeout` and `time_between_sessions` accept numeric strings
 - Validation for negative `deepLinkTimeout`
+- `RemoteCommandLogLevel` (`.debug`, `.info`, `.warning`, `.error`, `.silent`) for the initializers' `logLevel` argument
 
 ### Fixed
 - Empty entries in `command_name` (e.g. `"a, "`) are skipped instead of being logged as an event with an empty name
 - `isDebug` is set first in `initialize`, so debug logs cover initialization
-- `setsharingfilterforpartners` rejects a `sharing_filter` that is not an array of strings instead of resetting the filter
 
 ### Changed
-- AppsFlyer iOS SDK `>= 7.0.3, < 8.0` (SPM, CocoaPods), `>= 7.0.3` (Carthage); TealiumSwift `~> 2.19`
+- AppsFlyer iOS SDK `>= 7.0.3, < 8.0` (SPM), `>= 7.0.3` (Carthage); TealiumSwift `~> 2.19`
 - **Breaking:** `TealiumAppsFlyer.xcframework` (Carthage, release zip) is static and no longer bundles AppsFlyerLib. Link AppsFlyerLib in the app and set `TealiumAppsFlyer` to **Do Not Embed**. See [Installation](README.md#installation)
 - **Breaking:** remove your `AppsFlyerLib.shared().start()` call from `applicationDidBecomeActive`. SDK 7 starts inside the session-ready listener; `AppsFlyerSessionMode` decides who owns it
 - **Breaking:** `onReady` means "AppsFlyer has credentials" and runs on the main thread. Every command's SDK call queues until then and runs in command order
@@ -36,13 +37,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `conversion_data_received` carries the conversion data (3.0.0 tracked it without data) and is no longer tracked when `is_first_launch` is missing or not a Bool (3.0.0 tracked it in that case)
 - `RemoteCommandLogger` is public
 - Errors are logged as typed `AppsFlyerCommandError` through `RemoteCommandLogger` instead of `print`
-- Standardized parameter names and command structures
-- Internal: deprecated SDK methods replaced, `AppsFlyerConstants.Configuration` is a `String` enum, IDFA/IDFV settings handle deprecations
+- Internal: deprecated SDK methods replaced, `AppsFlyerConstants.Configuration` is a `String` enum
 
 ### Removed
+- **Breaking:** CocoaPods support. 4.0.0 is not published to CocoaPods; use Swift Package Manager or Carthage. See [Installation](README.md#installation)
 - **Breaking:** `setuseremails` and its `customer_emails`/`email_hash_type` parameters (removed in SDK 7). Use `setuseremail` with `email`, and unmap the old command, or it is logged as a custom event
 - **Breaking:** the public `AppsFlyerConstants.EventCommandNames` and `AppsFlyerConstants.Events` are removed; event names are resolved internally through `eventsMap`
-- **Breaking:** `wait_for_att_user_authorization_timeout_interval`, ignored by SDK 7. Use `.appManaged` to wait for ATT consent
 
 ## [3.0.0] - 2024-03-15
 

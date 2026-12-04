@@ -3,13 +3,19 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		C72F4698A0E98EC6058AC0A2 /* Pods_TealiumAppsFlyerExample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 003A19B08741348361D73596 /* Pods_TealiumAppsFlyerExample.framework */; };
+		42DCC1DA372D28DA8339F8A2 /* TealiumAppsFlyer in Frameworks */ = {isa = PBXBuildFile; productRef = DB171097F66DF3DBE89DBB60 /* TealiumAppsFlyer */; };
+		F2A85D3133B5E56FB8FE13B9 /* TealiumCore in Frameworks */ = {isa = PBXBuildFile; productRef = 52646D92DB726EC5DAA66A40 /* TealiumCore */; };
+		87EC95FD01C8F0710F557D5E /* TealiumLifecycle in Frameworks */ = {isa = PBXBuildFile; productRef = 09FBC7D91A47378433945ED8 /* TealiumLifecycle */; };
+		FF734CDCFAA5FFE87D3E72C2 /* TealiumTagManagement in Frameworks */ = {isa = PBXBuildFile; productRef = 9554D2DE4E4E9D935CE02BE1 /* TealiumTagManagement */; };
+		43637A2A6484348F998E0F29 /* TealiumRemoteCommands in Frameworks */ = {isa = PBXBuildFile; productRef = C3C755B134846AA90D3B5B50 /* TealiumRemoteCommands */; };
+		9C0B864E3043A26C67DF08B2 /* AppsFlyerLib in Frameworks */ = {isa = PBXBuildFile; productRef = F9E5EFF1117029308F438038 /* AppsFlyerLib */; };
 		CF030DAA251E853F002999B0 /* appsflyer.json in Resources */ = {isa = PBXBuildFile; fileRef = CF030DA9251E853F002999B0 /* appsflyer.json */; };
 		CF1400C323036575002AC330 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1400C223036575002AC330 /* AppDelegate.swift */; };
+		248AC1D8735AAE1FC2B9E1CF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5840DBF8D133D86F9B16CB4 /* SceneDelegate.swift */; };
 		CF1400CA23036576002AC330 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CF1400C923036576002AC330 /* Assets.xcassets */; };
 		CF1400D5230365B9002AC330 /* TealiumHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1400D4230365B9002AC330 /* TealiumHelper.swift */; };
 		CF1400D8230365C3002AC330 /* DateExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1400D6230365C2002AC330 /* DateExtensions.swift */; };
@@ -31,11 +37,10 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		003A19B08741348361D73596 /* Pods_TealiumAppsFlyerExample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TealiumAppsFlyerExample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		15D86D0F42D9093103AE4F89 /* Pods-TealiumAppsFlyerExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TealiumAppsFlyerExample.debug.xcconfig"; path = "Target Support Files/Pods-TealiumAppsFlyerExample/Pods-TealiumAppsFlyerExample.debug.xcconfig"; sourceTree = "<group>"; };
 		CF030DA9251E853F002999B0 /* appsflyer.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = appsflyer.json; sourceTree = "<group>"; };
 		CF1400BF23036575002AC330 /* TealiumAppsFlyerExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TealiumAppsFlyerExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CF1400C223036575002AC330 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E5840DBF8D133D86F9B16CB4 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		CF1400C923036576002AC330 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		CF1400CE23036576002AC330 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		CF1400D4230365B9002AC330 /* TealiumHelper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TealiumHelper.swift; sourceTree = "<group>"; };
@@ -66,7 +71,6 @@
 		CFB6B59C267974DB00D62D87 /* TealiumAutotracking.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = TealiumAutotracking.xcframework; path = Carthage/Build/TealiumAutotracking.xcframework; sourceTree = "<group>"; };
 		CFB6B59D267974DB00D62D87 /* TealiumTagManagement.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = TealiumTagManagement.xcframework; path = Carthage/Build/TealiumTagManagement.xcframework; sourceTree = "<group>"; };
 		CFE3050323E20D9700A13B14 /* TealiumAppsFlyerExample.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TealiumAppsFlyerExample.entitlements; sourceTree = "<group>"; };
-		D247F1D933285B182CBBE283 /* Pods-TealiumAppsFlyerExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TealiumAppsFlyerExample.release.xcconfig"; path = "Target Support Files/Pods-TealiumAppsFlyerExample/Pods-TealiumAppsFlyerExample.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,28 +78,23 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C72F4698A0E98EC6058AC0A2 /* Pods_TealiumAppsFlyerExample.framework in Frameworks */,
+				42DCC1DA372D28DA8339F8A2 /* TealiumAppsFlyer in Frameworks */,
+				F2A85D3133B5E56FB8FE13B9 /* TealiumCore in Frameworks */,
+				87EC95FD01C8F0710F557D5E /* TealiumLifecycle in Frameworks */,
+				FF734CDCFAA5FFE87D3E72C2 /* TealiumTagManagement in Frameworks */,
+				43637A2A6484348F998E0F29 /* TealiumRemoteCommands in Frameworks */,
+				9C0B864E3043A26C67DF08B2 /* AppsFlyerLib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		81E2F130CB92622A4A613A14 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				15D86D0F42D9093103AE4F89 /* Pods-TealiumAppsFlyerExample.debug.xcconfig */,
-				D247F1D933285B182CBBE283 /* Pods-TealiumAppsFlyerExample.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		CF1400B623036575002AC330 = {
 			isa = PBXGroup;
 			children = (
 				CF1400C123036575002AC330 /* TealiumAppsFlyerExample */,
 				CF1400C023036575002AC330 /* Products */,
-				81E2F130CB92622A4A613A14 /* Pods */,
 				CFB6B593267974DA00D62D87 /* Frameworks */,
 			);
 			sourceTree = "<group>";
@@ -116,6 +115,7 @@
 				CF1400D6230365C2002AC330 /* DateExtensions.swift */,
 				CF1400D7230365C3002AC330 /* ProductCell.swift */,
 				CF1400C223036575002AC330 /* AppDelegate.swift */,
+				E5840DBF8D133D86F9B16CB4 /* SceneDelegate.swift */,
 				CF030DA9251E853F002999B0 /* appsflyer.json */,
 				CF140183230366C0002AC330 /* Storyboard */,
 				CF1400DA230365E4002AC330 /* View Controllers */,
@@ -166,7 +166,6 @@
 				CFB6B59A267974DB00D62D87 /* TealiumRemoteCommands.xcframework */,
 				CFB6B59D267974DB00D62D87 /* TealiumTagManagement.xcframework */,
 				CFB6B599267974DB00D62D87 /* TealiumVisitorService.xcframework */,
-				003A19B08741348361D73596 /* Pods_TealiumAppsFlyerExample.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -178,18 +177,23 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = CF1400D123036576002AC330 /* Build configuration list for PBXNativeTarget "TealiumAppsFlyerExample" */;
 			buildPhases = (
-				6EE6C573833EBFF667D90655 /* [CP] Check Pods Manifest.lock */,
 				CF1400BB23036575002AC330 /* Sources */,
 				CF1400BC23036575002AC330 /* Frameworks */,
 				CF1400BD23036575002AC330 /* Resources */,
-				BF649306EB3C23349436D2DA /* [CP] Embed Pods Frameworks */,
-				792AA8AF7C2E9CEF13D516DF /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = TealiumAppsFlyerExample;
+			packageProductDependencies = (
+				DB171097F66DF3DBE89DBB60 /* TealiumAppsFlyer */,
+				52646D92DB726EC5DAA66A40 /* TealiumCore */,
+				09FBC7D91A47378433945ED8 /* TealiumLifecycle */,
+				9554D2DE4E4E9D935CE02BE1 /* TealiumTagManagement */,
+				C3C755B134846AA90D3B5B50 /* TealiumRemoteCommands */,
+				F9E5EFF1117029308F438038 /* AppsFlyerLib */,
+			);
 			productName = TealiumAppsFlyerExample;
 			productReference = CF1400BF23036575002AC330 /* TealiumAppsFlyerExample.app */;
 			productType = "com.apple.product-type.application";
@@ -218,6 +222,11 @@
 				Base,
 			);
 			mainGroup = CF1400B623036575002AC330;
+			packageReferences = (
+				3E35870BD237958FE859F034 /* XCLocalSwiftPackageReference ".." */,
+				F0BEBED7F673305717DFAB64 /* XCRemoteSwiftPackageReference "tealium-swift" */,
+				CFA21F85BFF736B86D7A02D6 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */,
+			);
 			productRefGroup = CF1400C023036575002AC330 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -243,65 +252,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		6EE6C573833EBFF667D90655 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-TealiumAppsFlyerExample-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		792AA8AF7C2E9CEF13D516DF /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TealiumAppsFlyerExample/Pods-TealiumAppsFlyerExample-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TealiumAppsFlyerExample/Pods-TealiumAppsFlyerExample-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TealiumAppsFlyerExample/Pods-TealiumAppsFlyerExample-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		BF649306EB3C23349436D2DA /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TealiumAppsFlyerExample/Pods-TealiumAppsFlyerExample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TealiumAppsFlyerExample/Pods-TealiumAppsFlyerExample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TealiumAppsFlyerExample/Pods-TealiumAppsFlyerExample-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		CF1400BB23036575002AC330 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -321,6 +271,7 @@
 				CF1400F2230365E4002AC330 /* LoginViewController.swift in Sources */,
 				CF1400F3230365E4002AC330 /* CategoryViewController.swift in Sources */,
 				CF1400C323036575002AC330 /* AppDelegate.swift in Sources */,
+				248AC1D8735AAE1FC2B9E1CF /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -378,7 +329,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -433,7 +384,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -445,7 +396,6 @@
 		};
 		CF1400D223036576002AC330 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 15D86D0F42D9093103AE4F89 /* Pods-TealiumAppsFlyerExample.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = TealiumAppsFlyerExample/TealiumAppsFlyerExample.entitlements;
@@ -465,7 +415,6 @@
 		};
 		CF1400D323036576002AC330 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D247F1D933285B182CBBE283 /* Pods-TealiumAppsFlyerExample.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = TealiumAppsFlyerExample/TealiumAppsFlyerExample.entitlements;
@@ -505,6 +454,65 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		3E35870BD237958FE859F034 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F0BEBED7F673305717DFAB64 /* XCRemoteSwiftPackageReference "tealium-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/tealium/tealium-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.19.0;
+			};
+		};
+		CFA21F85BFF736B86D7A02D6 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AppsFlyerSDK/AppsFlyerFramework";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DB171097F66DF3DBE89DBB60 /* TealiumAppsFlyer */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3E35870BD237958FE859F034 /* XCLocalSwiftPackageReference ".." */;
+			productName = TealiumAppsFlyer;
+		};
+		52646D92DB726EC5DAA66A40 /* TealiumCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F0BEBED7F673305717DFAB64 /* XCRemoteSwiftPackageReference "tealium-swift" */;
+			productName = TealiumCore;
+		};
+		09FBC7D91A47378433945ED8 /* TealiumLifecycle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F0BEBED7F673305717DFAB64 /* XCRemoteSwiftPackageReference "tealium-swift" */;
+			productName = TealiumLifecycle;
+		};
+		9554D2DE4E4E9D935CE02BE1 /* TealiumTagManagement */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F0BEBED7F673305717DFAB64 /* XCRemoteSwiftPackageReference "tealium-swift" */;
+			productName = TealiumTagManagement;
+		};
+		C3C755B134846AA90D3B5B50 /* TealiumRemoteCommands */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F0BEBED7F673305717DFAB64 /* XCRemoteSwiftPackageReference "tealium-swift" */;
+			productName = TealiumRemoteCommands;
+		};
+		F9E5EFF1117029308F438038 /* AppsFlyerLib */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CFA21F85BFF736B86D7A02D6 /* XCRemoteSwiftPackageReference "AppsFlyerFramework" */;
+			productName = AppsFlyerLib;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = CF1400B723036575002AC330 /* Project object */;
 }

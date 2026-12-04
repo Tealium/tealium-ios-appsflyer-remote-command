@@ -7,7 +7,10 @@
 //
 
 import UIKit
-import TealiumSwift
+import TealiumCore
+import TealiumLifecycle
+import TealiumRemoteCommands
+import TealiumTagManagement
 import TealiumAppsFlyer
 
 enum TealiumConfiguration {

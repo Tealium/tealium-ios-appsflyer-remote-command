@@ -8,12 +8,8 @@
 
 import Foundation
 import AppsFlyerLib
-#if COCOAPODS
-import TealiumSwift
-#else
 import TealiumCore
 import TealiumRemoteCommands
-#endif
 
 /// Who owns the SDK's single session-ready listener and `start`.
 ///

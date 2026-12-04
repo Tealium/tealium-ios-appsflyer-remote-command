@@ -9,7 +9,7 @@
 
 ## Installation
 
-Swift Package Manager and CocoaPods resolve AppsFlyerLib (`>= 7.0.3, < 8.0`) and TealiumSwift (`~> 2.19`) for you. See the [documentation](https://docs.tealium.com/platforms/remote-commands/integrations/appsflyer/) for their setup steps.
+Swift Package Manager resolves AppsFlyerLib (`>= 7.0.3, < 8.0`) and TealiumSwift (`~> 2.19`) for you. See the [documentation](https://docs.tealium.com/platforms/remote-commands/integrations/appsflyer/) for its setup steps. Since 4.0.0, the RemoteCommand is no longer published to CocoaPods.
 
 Since 4.0.0, `TealiumAppsFlyer.xcframework` is a static framework and no longer bundles its own copy of AppsFlyerLib. With Carthage or a manual install, the app links AppsFlyerLib itself, exactly once.
 

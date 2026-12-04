@@ -7,11 +7,7 @@
 //
 
 import Foundation
-#if COCOAPODS
-import TealiumSwift
-#else
 import TealiumRemoteCommands
-#endif
 
 /// Stands in for the response the RemoteCommands module passes to `AppsFlyerRemoteCommand`'s
 /// completion closure, so tests can exercise that closure instead of bypassing it.

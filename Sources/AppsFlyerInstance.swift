@@ -8,12 +8,8 @@
 
 import Foundation
 import AppsFlyerLib
-#if COCOAPODS
-import TealiumSwift
-#else
 import TealiumCore
 import TealiumRemoteCommands
-#endif
 
 public protocol AppsFlyerCommand {
     var logger: RemoteCommandLogger { get }
