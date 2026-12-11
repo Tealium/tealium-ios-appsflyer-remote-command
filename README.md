@@ -11,33 +11,31 @@
 
 Swift Package Manager resolves AppsFlyerLib (`>= 7.0.3, < 8.0`) and TealiumSwift (`~> 2.19`) for you. See the [documentation](https://docs.tealium.com/platforms/remote-commands/integrations/appsflyer/) for its setup steps. Since 4.0.0, the RemoteCommand is no longer published to CocoaPods.
 
-Since 4.0.0, `TealiumAppsFlyer.xcframework` is a static framework and no longer bundles its own copy of AppsFlyerLib. With Carthage or a manual install, the app links AppsFlyerLib itself, exactly once.
+Since 4.0.0, `TealiumAppsFlyer.xcframework` is a dynamic framework and does not bundle its own copy of AppsFlyerLib. With Carthage or a manual install, the app links AppsFlyer's **dynamic** `AppsFlyerLib.xcframework` once, as a separate embedded framework. Do not also link the static AppsFlyerLib, or the SDK is duplicated in the app.
 
 ### Carthage
 
-1. Add the RemoteCommand to your Cartfile. Remove any other AppsFlyer `binary` line, because this repository's Cartfile already pulls AppsFlyerLib:
+1. Add the RemoteCommand to your Cartfile. Remove any other AppsFlyer `binary` line (such as AppsFlyer's own `appsflyer-ios.json`, which is static only), because this repository's Cartfile already pulls AppsFlyer's dynamic AppsFlyerLib:
    ```
    github "tealium/tealium-ios-appsflyer-remote-command"
    ```
 2. Run `carthage update --use-xcframeworks --platform iOS`.
-3. Drag these frameworks from `Carthage/Build` into your app target's **Frameworks, Libraries, and Embedded Content**:
+3. Drag these frameworks from `Carthage/Build` into your app target's **Frameworks, Libraries, and Embedded Content**, all set to **Embed & Sign**:
 
    | Framework | Embed |
    |---|---|
-   | `TealiumAppsFlyer.xcframework` | Do Not Embed (static) |
-   | `AppsFlyerLib.xcframework` | Do Not Embed (static) |
+   | `TealiumAppsFlyer.xcframework` | Embed & Sign |
+   | `AppsFlyerLib.xcframework` | Embed & Sign |
    | `TealiumCore.xcframework` | Embed & Sign |
    | `TealiumRemoteCommands.xcframework` | Embed & Sign |
 
 ### Manual (xcframework)
 
 1. Download `tealium.xcframework.zip` from [Releases](https://github.com/Tealium/tealium-ios-appsflyer-remote-command/releases). It contains only `TealiumAppsFlyer.xcframework`.
-2. Add AppsFlyerLib `>= 7.0.3, < 8.0` from [AppsFlyerFramework releases](https://github.com/AppsFlyerSDK/AppsFlyerFramework/releases) (`AppsFlyerLib.xcframework.zip` is static, `AppsFlyerLib-Dynamic.xcframework.zip` is dynamic), and `TealiumCore` and `TealiumRemoteCommands` `~> 2.19` from [tealium-swift](https://github.com/tealium/tealium-swift).
-3. Set `TealiumAppsFlyer.xcframework` to **Do Not Embed**. Set AppsFlyerLib to **Do Not Embed** for its static build, or **Embed & Sign** for its dynamic build.
+2. Download AppsFlyerLib `>= 7.0.3, < 8.0` from [AppsFlyerFramework releases](https://github.com/AppsFlyerSDK/AppsFlyerFramework/releases). Use `AppsFlyerLib-Dynamic.xcframework.zip`, not the static `AppsFlyerLib.xcframework.zip`. Also add `TealiumCore` and `TealiumRemoteCommands` `~> 2.19` from [tealium-swift](https://github.com/tealium/tealium-swift).
+3. Set `TealiumAppsFlyer.xcframework`, `AppsFlyerLib` and the Tealium frameworks to **Embed & Sign**.
 
-### Privacy manifest with static AppsFlyerLib
-
-With the static AppsFlyerLib (Carthage, or `AppsFlyerLib.xcframework.zip`), the AppsFlyer code is linked into your app binary, but its `PrivacyInfo.xcprivacy` is not copied into the app. Copy its entries from `AppsFlyerLib.xcframework/ios-arm64/AppsFlyerLib.framework/PrivacyInfo.xcprivacy` into your app's own privacy manifest.
+Because AppsFlyerLib is dynamic and embedded, its own `PrivacyInfo.xcprivacy` ships inside the app with the framework. No manual privacy manifest copy is needed.
 
 ## Session modes
 
